@@ -2,6 +2,7 @@ A list of desired peripherals to FPCA:
 
 - display
 - keyboard (either on-pcb or PS/2)
+- trackball (blackberry style - search "trackball breakout")
 - external storage (micro-SD card?)
 - external RAM (SRAM or SDRAM)
 - some kind of external debugging interface
