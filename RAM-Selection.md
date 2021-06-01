@@ -21,17 +21,20 @@ We will want to minimise pin count where possible, to maximise the number of pin
 
 Static RAM should be easier to control, but comes in at smaller densities and higher costs.
 
-16Mb, TSOP-54, 100MHz, £11, 
+16Mb, TSOP-54, 100MHz, £11
 
 https://www.mouser.co.uk/ProductDetail/ISSI/IS61WV20488FBLL-10T2LI?qs=l7cgNqFNU1j6wtnb3vDV6w%3D%3D
 
-# PSRAM
 
-Psuedo-static RAM is DRAM that has auto-refreshing circuitry built in, so it can expose a more SRAM-like interface.
-It is much rarer though.
+For a smaller package:
+16Mb, TSOP-44, 100MHz, £10
+https://www.mouser.co.uk/ProductDetail/ISSI/IS61WV20488FBLL-10TLI?qs=l7cgNqFNU1hrNZYLU3MwTg%3D%3D
 
 
 # SDRAM
+
+This provides the largest capacities at the lowest cost, but needs a minimum 54 pins (of our max 107 pin IO!)
+
 This is the chip used in the SDRAM reference design here:
 http://www.latticesemi.com/Products/FPGAandCPLD/iCE40?ActiveTab=Reference+Design#_21E33C7EC0BD48AA80FE384ED73CC895
 
