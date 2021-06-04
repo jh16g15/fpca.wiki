@@ -1,6 +1,8 @@
 https://www.mouser.co.uk/ProductDetail/ISSI/IS61WV20488FBLL-10T2LI?q
 https://www.mouser.co.uk/datasheet/2/198/61-64WV20488FALL-FBLL-1518520.pdfs=l7cgNqFNU1j6wtnb3vDV6w%3D%3D
 
+About £10ish
+
 Comes in TSOP-44 and TSOP-54.
 
 TSOP-44
